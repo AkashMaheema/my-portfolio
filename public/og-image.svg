@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b0f14"/>
+      <stop offset="1" stop-color="#1b2634"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <text x="80" y="200" font-family="Inter,Arial,sans-serif" font-size="64" fill="#e8eaed" font-weight="700">Akash Maheema</text>
+  <text x="80" y="270" font-family="Inter,Arial,sans-serif" font-size="36" fill="#c9d1d9">Web Developer & Blockchain Enthusiast</text>
+  <text x="80" y="350" font-family="Inter,Arial,sans-serif" font-size="24" fill="#9ba3af">Next.js · React · TypeScript · Web3</text>
+</svg>
